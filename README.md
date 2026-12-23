@@ -54,7 +54,7 @@ I'm particularly interested in **backend engineering, API design, PostgreSQL, cl
 
 ---
 
-## 🧠 Engineering Interests
+## Engineering Interests
 
 * Backend & API architecture
 * REST and GraphQL APIs
@@ -66,38 +66,7 @@ I'm particularly interested in **backend engineering, API design, PostgreSQL, cl
 * CI/CD and deployment automation
 * Performance, scalability and reliability
 * Distributed systems and asynchronous processing
-
----
-
-## ⭐ Featured Projects
-
-### 🛒 E-Commerce Platform
-
-**Java · Spring Boot · React · REST · JWT · SQL**
-
-Full-stack e-commerce application demonstrating authentication, product management, shopping cart, checkout workflows and REST API integration.
-
-➡️ [View Project](https://github.com/ashimsharma337/ecommerce-frontend-backend)
-
----
-
-### 🍽️ Restaurant Inventory Management
-
-**Next.js** · **React** · **GraphQL (Apollo)** · **PostgreSQL** · **SQLite (FTS5)** · **Docker/K8s**
-
-Inventory dashboard with a GraphQL API, full-text search cache, and Kubernetes deployment manifests.
-
-➡️ [View Project](https://github.com/ashimsharma337/Restaurant-Inventory-Management)
-
----
-
-### 🐍 Python / FastAPI Monorepo
-
-**Python · FastAPI · PostgreSQL · SQL**
-
-Backend-focused Python projects exploring API development, PostgreSQL integration, database design and scalable application structure.
-
-➡️ [View Project](https://github.com/ashimsharma337/python-monorepo)
+* AI/ML integration and LLM application development
 
 ---
 
@@ -109,28 +78,3 @@ Backend-focused Python projects exploring API development, PostgreSQL integratio
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ashimsharma337&color=blue&style=flat)
 
----
-
-## 📚 Currently Learning & Building
-
-* Advanced PostgreSQL
-* FastAPI & Python backend development
-* GraphQL API architecture
-* Docker & Kubernetes
-* AWS cloud architecture
-* Scalable backend systems
-* System design
-
----
-
-## 🤝 Let's Connect
-
-I'm interested in collaborating on interesting software engineering projects, backend systems, APIs and cloud-native applications.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat\&logo=linkedin)](YOUR_LINKEDIN_URL)
-
-[![GitHub](https://img.shields.io/badge/GitHub-ashimsharma337-black?style=flat\&logo=github)](https://github.com/ashimsharma337)
-
----
-
-> **Build it. Understand it. Improve it.**
